@@ -1,0 +1,6 @@
+obj/
+lib/minilibx-linux/
+*.o
+so_long
+.DS_Store
+*.a
