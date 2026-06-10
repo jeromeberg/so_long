@@ -4,11 +4,13 @@
 ![42](https://img.shields.io/badge/42-000000?style=for-the-badge&logo=42&logoColor=white)
 ![Grade: 100%](https://img.shields.io/badge/Grade-100%25-brightgreen?style=for-the-badge)
 
-A small 2D game in C built with MinilibX. 
+A small 2D game in C built with MinilibX.
 
 The goal is to collect all the eggs and reach the exit chest.
 
-The project covers keyboard event handling, texture rendering and map parsing.
+This project covers keyboard event handling, texture rendering and map parsing.
+
+
 
 ![so_long](./assets/so_long.png)
 
@@ -50,7 +52,6 @@ make
 
 ```bash
 make        # compile
-make debug  # compile (debug mode)
 make mlx    # clone mlx
 make clean  # remove objects
 make fclean # remove objects and executable
